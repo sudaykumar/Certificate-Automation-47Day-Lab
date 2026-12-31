@@ -1,0 +1,5 @@
+work/
+__pycache__/
+*.pyc
+results_run.log
+run_all.py
