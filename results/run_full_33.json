@@ -1,0 +1,25 @@
+{
+  "process": "full",
+  "seed": 33,
+  "log": {
+    "partial": {
+      "injected": 6,
+      "detected": 6
+    },
+    "binding": {
+      "injected": 8,
+      "detected": 8
+    },
+    "hidden": {
+      "injected": 30,
+      "detected": 30
+    },
+    "unverified_rollback": {
+      "injected": 1,
+      "detected": 1
+    }
+  },
+  "stale_endpoints": 0,
+  "dependents_total": 42,
+  "verify_ms_per_endpoint_median": 13.6
+}

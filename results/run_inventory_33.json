@@ -1,0 +1,25 @@
+{
+  "process": "inventory",
+  "seed": 33,
+  "log": {
+    "partial": {
+      "injected": 6,
+      "detected": 0
+    },
+    "binding": {
+      "injected": 8,
+      "detected": 0
+    },
+    "hidden": {
+      "injected": 30,
+      "detected": 0
+    },
+    "unverified_rollback": {
+      "injected": 1,
+      "detected": 0
+    }
+  },
+  "stale_endpoints": 6,
+  "dependents_total": 42,
+  "verify_ms_per_endpoint_median": null
+}
