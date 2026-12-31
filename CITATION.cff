@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated paper and this repository."
+title: "Certificate Automation Lab (47-Day Era)"
+type: software
+authors:
+  - family-names: Soma
+    given-names: "Uday Kumar"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/sudaykumar/Certificate-Automation-47Day-Lab"
+license: MIT
+version: "1.0.0"
+date-released: "2027-01-01"
+keywords: [tls, pki, certificate-management, acme, network-automation]
+preferred-citation:
+  type: article
+  title: "Certificate Automation for the 47-Day Era: Renewal Workload Modeling, Endpoint Verification and Blast-Radius Analysis"
+  authors:
+    - family-names: Soma
+      given-names: "Uday Kumar"
+  year: 2027
+  notes: "Preprint"
